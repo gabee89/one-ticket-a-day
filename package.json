@@ -1,0 +1,12 @@
+{
+  "name": "one-ticket-a-day",
+  "version": "1.0.0",
+  "private": true,
+  "description": "오늘도 한 장 — 햄스터 로또 번호·구매일 기록 웹앱",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "check": "node scripts/check.cjs",
+    "dev": "node scripts/dev.cjs"
+  }
+}
