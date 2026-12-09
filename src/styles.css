@@ -328,6 +328,7 @@ body { background:radial-gradient(ellipse at 84% 7%,#e4f3ec,transparent 47%),var
 .home-stage h1 span { color:#68428c; }
 .hero-copy .eyebrow { color:#54346c; background:#f9f2ffdc; border-color:#a184bc94; }
 .hero-copy .hero-description { margin:10px 0 0; color:#4f435d; font-size:15px; font-weight:650; line-height:1.4; word-break:keep-all; }
+.hero-mascot { display:contents; }
 .hero-hamster { left:69%; bottom:13px; width:clamp(109px,22vw,251px); }
 .hero-impact { left:65%; bottom:45%; color:#603b84; text-shadow:1px 2px #f8edff,-1px -1px #f8edff,2px -1px #f8edff,-2px 1px #f8edff; font-family:"Jua","Pretendard Variable",sans-serif; font-weight:400; }
 
@@ -373,14 +374,15 @@ footer { padding-top:21px; color:#594972; }
   .hero-wrap.home-stage { width:calc(100% - 24px); border-radius:22px; }
   .home-stage .hero { min-height:0; padding:14px 11px 13px; }
   .home-stage .hero-copy { width:100%; max-width:none; }
-  .home-stage .hero-art { height:clamp(245px,53vw,350px); object-position:89% 50%; mask-image:linear-gradient(#000 84%,transparent); }
+  .home-stage .hero-art { height:clamp(275px,56vw,385px); object-position:89% 50%; mask-image:linear-gradient(#000 84%,transparent); }
   .hero-wrap.home-stage::after { background:linear-gradient(180deg,#eee4faf7 0%,#eee4fa9f 24%,#eee4fa05 41%,#eee4fa 63%),linear-gradient(90deg,#eee4fac7,transparent 82%); }
   .home-stage h1 { font-size:clamp(47px,11.6vw,70px); }
   .hero-copy .eyebrow { margin-bottom:6px; }
   .hero-copy .hero-description { margin:6px 0 0; font-size:13px; }
-  .hero-hamster { left:auto; right:13%; width:clamp(92px,25vw,145px); bottom:auto; top:clamp(109px,23vw,139px); }
-  .hero-impact { left:auto; right:43%; bottom:auto; top:clamp(138px,28vw,185px); font-size:24px; }
-  .launch { margin-top:clamp(124px,25vw,164px); padding:11px; }
+  .hero-mascot { display:flex; position:relative; align-self:stretch; justify-content:flex-end; margin-top:14px; padding:0 13% 6px 0; }
+  .hero-hamster { position:static; width:clamp(92px,25vw,145px); }
+  .hero-impact { left:auto; right:calc(13% + clamp(92px,25vw,145px) - 6px); bottom:auto; top:33%; font-size:24px; }
+  .launch { margin-top:10px; padding:11px; }
 }
 @media(max-width:370px) {
   .brand { font-size:21px; }
